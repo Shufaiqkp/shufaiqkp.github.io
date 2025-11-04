@@ -1,5 +1,4 @@
-# shufaiqkp.github.io
-My personal website hosted with GitHub Pages
+
 <html>
   <head>
     <title>portfolio</title>
